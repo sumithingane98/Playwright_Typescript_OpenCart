@@ -1,0 +1,17 @@
+[
+
+    {
+        "testName": "Valid Login",
+        "email":"sumit@abc.com",
+        "password":"Sumit@9898",
+        "expected": "success"
+    },
+
+    {
+        "testName": "Invalid Login",
+        "email":"invalid@abc.com",
+        "password":"Invalid@123",
+        "expected": "failure"
+    }
+
+]
